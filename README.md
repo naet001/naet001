@@ -37,4 +37,4 @@ Distributed systems, backend architecture, applied AI, and systems programming.
 
 ### Connect
 
-[Portfolio](https://nommoh-hayab.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nommoh-hayab-712abb440) · [Email](mailto:hnommoh@gmail.com)
+[Portfolio](https://hnommoh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nommoh-hayab-712abb440) · [Email](mailto:hnommoh@gmail.com)
